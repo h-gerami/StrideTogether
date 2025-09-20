@@ -10,7 +10,7 @@ export interface Run {
     name: string;
     profilePicture?: string;
   };
-  createdAt: Date;
+  createdAt: string;
 }
 
 export interface CreateRunData {

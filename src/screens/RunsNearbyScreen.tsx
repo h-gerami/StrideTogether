@@ -5,8 +5,8 @@ import {
   FlatList,
   TouchableOpacity,
   StyleSheet,
-  SafeAreaView,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRuns } from '../context/RunContext';
 import { Run } from '../types';
 import MapView, { Marker, Polyline } from 'react-native-maps';

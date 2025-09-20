@@ -47,7 +47,7 @@ export const RunProvider: React.FC<{ children: React.ReactNode }> = ({ children 
               name: 'Alex Johnson',
               profilePicture: 'https://via.placeholder.com/50',
             },
-            createdAt: new Date('2024-01-15T08:00:00Z'),
+            createdAt: '2024-01-15T08:00:00Z',
           },
           {
             id: '2',
@@ -62,7 +62,7 @@ export const RunProvider: React.FC<{ children: React.ReactNode }> = ({ children 
               name: 'Sarah Chen',
               profilePicture: 'https://via.placeholder.com/50',
             },
-            createdAt: new Date('2024-01-15T18:30:00Z'),
+            createdAt: '2024-01-15T18:30:00Z',
           },
         ];
         setRuns(dummyRuns);
@@ -81,7 +81,7 @@ export const RunProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         name: 'You',
         profilePicture: 'https://via.placeholder.com/50',
       },
-      createdAt: new Date(),
+      createdAt: new Date().toISOString(),
     };
 
     const updatedRuns = [newRun, ...runs];

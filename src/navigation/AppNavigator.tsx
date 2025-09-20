@@ -2,7 +2,7 @@ import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { createStackNavigator } from '@react-navigation/stack';
-import { Ionicons } from '@expo/vector-icons';
+import { Ionicons } from 'expo-vector-icons';
 
 import RunsNearbyScreen from '../screens/RunsNearbyScreen';
 import CreateRunScreen from '../screens/CreateRunScreen';
@@ -14,7 +14,7 @@ const Stack = createStackNavigator();
 const RunsStack = () => (
   <Stack.Navigator>
     <Stack.Screen
-      name="RunsNearby"
+      name="RunsList"
       component={RunsNearbyScreen}
       options={{ title: 'Runs Nearby' }}
     />
